@@ -2,8 +2,11 @@
 .claude
 .trae
 
-# 敏感配置文件
-ssh-mcp/ssh-config.toml
+
+
+# 草稿文件夹
+drafts/
+草稿-论坛分享帖.md
 
 # Node.js
 node_modules/
