@@ -1,0 +1,16 @@
+{
+  "name": "ssh-mcp",
+  "version": "1.0.0",
+  "description": "SSH MCP Server for remote server control",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "ssh2": "^1.15.0",
+    "ssh2-sftp-client": "^9.0.0",
+    "toml": "^3.0.0"
+  }
+}

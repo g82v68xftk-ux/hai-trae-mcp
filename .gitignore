@@ -1,0 +1,14 @@
+.gitnexus
+.claude
+.trae
+
+# 敏感配置文件
+ssh-mcp/ssh-config.toml
+
+# Node.js
+node_modules/
+package-lock.json
+
+# 截图文件
+image/
+*.png
